@@ -11,7 +11,7 @@
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
     <body class="antialiased bg-gray-900 text-gray-100 min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white">
-
+        <!--Comentario de prueba --> 
         <div class="relative flex flex-col justify-center items-center min-h-screen bg-dots-darker bg-center selection:bg-red-500 selection:text-white overflow-hidden">
             
             @if (Route::has('login'))
